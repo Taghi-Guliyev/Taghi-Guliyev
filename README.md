@@ -4,7 +4,6 @@
 
 📍 Currently studying **MS in Finance** at the **University of Illinois Urbana-Champaign**  
 🎓 Bachelor's in **Business Administration** (Azerbaijan State Economic University) with strong foundations in economics, quantitative analysis, and accounting  
-💼 On a mission to break into **quantitative finance** and apply data-driven strategies to real markets  
 
 ---
 
