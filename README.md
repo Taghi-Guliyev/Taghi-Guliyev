@@ -33,17 +33,12 @@ My GitHub is my playground for research and code — you’ll find:
 
 ---
 
-## 🎯 Career Goal  
-
-> To build and optimize **quantitative trading systems** that combine economic intuition with advanced statistical and ML methods — and use them to generate real-world impact in investment management.  
-
----
 
 ## 🌟 Fun Facts  
 
 - 🏦 I’ve tested **50+ trading strategies** (many fail forward-testing — but I learn from each).  
 - ✈️ Moved from Azerbaijan to the U.S. to pursue my dream degree in finance.  
-- 📄 Published **two finance-related research papers**, including one in a **Scopus Q1** journal.  
+- 📄 Published **three finance-related research papers**, including one in a **Scopus Q1** journal.  
 - 📈 I scalp trade — my typical trades last only **10–15 minutes**.  
 
 ---
